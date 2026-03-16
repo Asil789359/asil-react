@@ -1,11 +1,4 @@
- {
-    "name": ,
-    "description": "description",
-    "authors": "author",
-    "version": "1.0.0",
-    "main": "pathToMain",
-    "dependencies": {}
- }
+{
   "name": "@whatisjery/react-fluid-distortion",
   "description": "A react-three-fiber component for creating fluid distortion effects",
   "author": "Jeremie Nallet",
